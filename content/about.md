@@ -4,7 +4,7 @@ title: "About"
 
 ## Hi, I'm Dan Foreman-Mackey
 
-I'm a Research Engineer in New York City, working on AI Interpretability.
+I'm a retired computational astrophysicist.
 Previously, I worked on [JAX](https://github.com/jax-ml/jax) at Google DeepMind, and before that I was an astrophysicist who developed open source scientific software.
 
 ### Code
